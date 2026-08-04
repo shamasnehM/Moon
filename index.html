@@ -1,53 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="assets/css/main.css">
 </head>
+
 <body>
     <div class="header">
-        <div class="logo">
-            <a href="index.html">
-                <img src="assets/img/logo.svg" alt="logo">
-            </a>
-        </div>
-        <div class="list">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="shop.html">Shop</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </div>
-        <div class="icons">
-            <ul>
-                <li><img src="assets/img/Search.svg" alt=""></li>
-                <li><img src="assets/img/Avatar.svg" alt=""></li>
-                <li><img src="assets/img/Heart.svg" alt=""></li>
-                <li><img src="assets/img/Shopping cart.svg" alt=""></li>
-            </ul> 
+        <div class="container">
+            <div class="row-flex">
+                <div class="menu">
+                    <button>
+                        <img src="assets/img/icons/Menu.svg" alt="Menu">
+                    </button>
+                </div>
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/img/logo.svg" alt="logo">
+                    </a>
+                </div>
+                <div class="list">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="icons">
+                    <ul>
+                        <li class="hidden-icon"><a href="#"> <img src="assets/img/icons/Search.svg" alt=""> </a> </li>
+                        <li class="hidden-icon"><a href="#"> <img src="assets/img/icons/Avatar.svg" alt=""> </a></li>
+                        <li class="hidden-icon"><a href="#"> <img src="assets/img/icons/Heart.svg" alt=""> </a></li>
+                        <li><a href="#"> <img src="assets/img/icons/Shopping cart.svg" alt=""> </a></li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </div>
 
     <div class="collection_section">
-        <div class="collection">
-            <img src="./assets/img/TableWare.png" alt="Table Ware">
-            <h2>Table Ware</h2>
-        </div>
-        <div class="collection">
-            <img src="./assets/img/Home decor.png" alt="Home Decor">
-            <h2>Home Decor</h2>
-        </div>
-        <div class="collection">
-            <img src="./assets/img/holiday.png" alt="Holiday Decor">
-            <h2>Holiday</h2>
-        </div>
-        <div class="collection">
-            <img src="./assets/img/Collection.png" alt="Collection">
-            <h2>Collection</h2>
+        <div class="container">
+            <div class="row-flex">
+                <div class="collection">
+                    <img src="./assets/img/collections/TableWare.webp" alt="Table Ware">
+                    <h2 class="collection-heading">Table Ware</h2>
+                </div>
+                <div class="collection">
+                    <img src="./assets/img/collections/Home decor.webp" alt="Home Decor">
+                    <h2 class="collection-heading">Home Decor</h2>
+                </div>
+                <div class="collection">
+                    <img src="./assets/img/collections/Holiday.webp" alt="Holiday Decor">
+                    <h2 class="collection-heading" >Holiday</h2>
+                </div>
+                <div class="collection">
+                    <img src="./assets/img/collections/Collection.webp" alt="Collection">
+                    <h2 class="collection-heading">Collection</h2>
+                </div>
+            </div>
         </div>
     </div>
+
+    <!-- <div style="background-color: #B45309;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, assumenda qui! Possimus optio aspernatur aliquid, quisquam qui eaque, totam vel odio exercitationem doloribus veniam itaque fugiat pariatur eum aliquam voluptas!</div>
+    <div style="background-color: #BE5103;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, assumenda qui! Possimus optio aspernatur aliquid, quisquam qui eaque, totam vel odio exercitationem doloribus veniam itaque fugiat pariatur eum aliquam voluptas!</div>
+    <div st yle="background-color: #EA580C;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, assumenda qui! Possimus optio aspernatur aliquid, quisquam qui eaque, totam vel odio exercitationem doloribus veniam itaque fugiat pariatur eum aliquam voluptas!</div> -->
 </body>
+
 </html>
